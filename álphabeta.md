@@ -1,6 +1,6 @@
 ### hhire álphabeta
 
-sharpa ri mailo il 26e **álphabet**oja eotrav im nau.
+sharpa ri mailo il 26e **álphabet**oja eotrav im ndau.
 
 |a|b|c|d|e|f|g|h|i|j|
 |---|---|---|---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@ sharpa ri mailo il 26e **álphabet**oja eotrav im nau.
 V: **guoshensonim**a
 C: **kkizimensonim**a
 
-im ésiplau, guoshe talkije **strim**a ri jucto il chiratau eotrav im nau.
+im ésiplau, guoshe talkije **strim**a ri jucto il chiratau eotrav im ndau.
 
 - a i u e o
 
