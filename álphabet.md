@@ -46,3 +46,5 @@ diacriticale markoja li juctoe strima ri jekro il hhire strimache jalliau.
 - `qã` = `qja`
 - `q̄a` = `qla`
 - `qā` = `qla`
+
+jekru, sharpa ri mailo il 26e álphabetojau ijekr.
