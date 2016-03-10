@@ -4,4 +4,4 @@ parhalko inue sharpe wikía!
 
 1. [[álphabeta]]
 2. [[stra]]
-
+3. [[stre tedredocha]]
