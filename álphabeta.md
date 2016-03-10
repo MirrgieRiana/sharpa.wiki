@@ -1,4 +1,4 @@
-### hhire álphabetia
+### hhire álphabeta
 
 sharpa ri mailo il 26e **álphabet**oja eotrav im nau.
 
@@ -17,7 +17,7 @@ im ésiplau, guoshe talkije **strim**a ri jucto il chiratau eotrav im nau.
 
 - a i u e o
 
-### kkize álphabetia
+### kkize álphabeta
 
 nii trave álphabete jalljojia ri trrodo il sonau ejekrue hhire álphabetia.
 
