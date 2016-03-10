@@ -4,7 +4,7 @@
 - koirenstra ri solo im kutipau eude spektenstria.
 - koirenstra ri shretrorelo ibue >1e guoshensone strima.
 
-`tipta`
+*tipta*
 
 |stra|fde koirenstria|spektenstria|nde koirenstria|
 |---|---|---|---|
