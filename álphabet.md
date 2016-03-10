@@ -1,6 +1,6 @@
 ### hhire álphabetia
 
-sharpa ri mailo il 26e álphabetoja eotrav im nau.
+sharpa ri mailo il 26e **álphabet**oja eotrav im nau.
 
 |a|b|c|d|e|f|g|h|i|j|
 |---|---|---|---|---|---|---|---|---|---|
@@ -10,16 +10,16 @@ sharpa ri mailo il 26e álphabetoja eotrav im nau.
 |u|v|w|x|y|z|
 |V|C|C|C|V|C|
 
-V: guoshensonima
-C: kkizimensonima
+V: **guoshensonim**a
+C: **kkizimensonim**a
 
-im ésiplau, guoshe talkije strima ri jucto il chiratau eotrav im nau.
+im ésiplau, guoshe talkije **strim**a ri jucto il chiratau eotrav im nau.
 
 - a i u e o
 
 ### kkize álphabetia
 
-nii trave álphabete jalljojia ri trrodo il vrsonimau ijekr hhire álphabetiau.
+nii trave álphabete jalljojia ri trrodo il sonau ejekrue hhire álphabetia.
 
 |sh|ch|th|dh|
 |---|---|---|---|
@@ -31,7 +31,7 @@ nii trave álphabete jalljojia ri trrodo il vrsonimau ijekr hhire álphabetiau
 
 ### diacriticale markoja
 
-diacriticale markoja li juctoe strima ri jekro il hhire strimache jalliau.
+**diacritical**e **mark**oja li juctoe strima ri jekro il hhire strimache jalliau.
 
 |á|í|ú|é|ó|
 |---|---|---|---|---|
