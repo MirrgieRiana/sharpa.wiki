@@ -12,6 +12,8 @@ stra ri juctoijo ilue <=1 daise koirenstra.
 
 `Kau` eurame `-Vu`e koirenstra ri jekro il `V-`.
 
+- `Kau` = `aK`
+
 ### stre kipteima
 
 paise koirenstra ri trrodo in strau il kipteimau.
