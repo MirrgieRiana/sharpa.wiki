@@ -1,7 +1,8 @@
-parhalko inue sharpe wikía!
+parhalko inue sharpe wikíia!
 
 ## joroja
 
 1. [[álphabeta]]
-2. [[stra]]
-3. [[stre tedredocha]]
+1. [[stra]]
+1. [[stre tedredocha]]
+1. [[llede stra]]
