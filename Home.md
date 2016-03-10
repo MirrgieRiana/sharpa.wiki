@@ -1,5 +1,7 @@
-parhalko inue sharpe wikía
+parhalko inue sharpe wikía!
 
-1. [[álphabet]]
+## joroja
 
+1. [[álphabeta]]
+2. [[stra]]
 
