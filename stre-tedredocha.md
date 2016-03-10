@@ -10,6 +10,8 @@ stra ri juctoijo ilue <=1 daise koirenstra.
 
 - `Ka eKue Ka`
 
+`Kau` eurame `-Vu`e koirenstra ri jekro il `V-`.
+
 ### stre kipteima
 
 paise koirenstra ri trrodo in strau il kipteimau.
