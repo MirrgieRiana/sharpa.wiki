@@ -7,3 +7,10 @@
 - `mi` **henve harga**
 - `si` **qelme harga**
 - `bi` **cale harga**
+
+### tipta
+
+`thia`: `I`, `porta`: `a potato`
+
+- `thia ri karto il portau.` 
+- `I eat a potato.`
