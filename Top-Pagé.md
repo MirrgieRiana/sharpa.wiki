@@ -1,5 +1,5 @@
 parhalko inue sharpe wikía
 
-1. [[Alphabet]]
+1. [[álphabet|Alphabet]]
 
 
