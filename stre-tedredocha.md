@@ -2,7 +2,8 @@ koirenstra ri trrodo in strau il tedredochau. hia ri haiso ilue **stre tedredoch
 
 liffeli, nda mi travoe ka mi stra ri tedredo(`K` ri hane spektenstra).
 
-- `Kii Ke Ka Ki Ko Ku`
+- -> `Kii Ke Ka Ki Ko Ku` ->
+- -> `uK oK iK aK eK iiK` ->
 
 `Kue` eurame `-uV`e koirenstra ri daiso ilue mii joime mere stra.
 hie koirenstra ri haiso ilue **daise koirenstra**(hia nii eurame koirenstra ri haiso ilue **paise koirenstra**).
