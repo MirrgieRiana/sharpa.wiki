@@ -5,7 +5,7 @@ liffeli, nda mi travoe ka mi stra ri tedredo(`K` ri hane spektenstra).
 - `Kii Ke Ka Ki Ko Ku`
 
 `Kue` eurame `-uV`e koirenstra ri daiso ilue mii joime mere stra.
-hie koirenstra ri haiso ilue **daise koirenstra**(hia nii eurame koirenstra ri haiso ilue paise koirenstra).
+hie koirenstra ri haiso ilue **daise koirenstra**(hia nii eurame koirenstra ri haiso ilue **paise koirenstra**).
 stra ri juctoijo ilue <=1 daise koirenstra.
 
 - `Ka eKue Ka`
