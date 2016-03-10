@@ -7,6 +7,6 @@
 
 |stra|fde koirenstria|spektenstria|nde koirenstria|
 |---|---|---|---|
-|`stra`|``|`str`|`a`|
-|`stria`|``|`str`|`ia`|
+|`stra`|` `|`str`|`a`|
+|`stria`|` `|`str`|`ia`|
 |`ekue`|`e`|`k`|`ue`|
