@@ -1,4 +1,4 @@
-parhalko inue sharpe wikíia!
+parhalko inue sharpe wikí'ia!
 
 ## joroja
 
@@ -6,3 +6,4 @@ parhalko inue sharpe wikíia!
 1. [[stra]]
 1. [[stre tedredocha]]
 1. [[llede stra]]
+
